@@ -1,1 +1,5 @@
-Welcome to the demo-mermaid wiki!
+## Mermaidで書いてみる
+```mermaid
+flowchart LR
+A --> B
+```
